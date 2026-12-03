@@ -160,7 +160,7 @@ public class TeleOp extends LinearOpMode {
     /** Launcher is latched: releasing X does not turn it off; Y does. */
     public void launch() {
         if (gamepad2.x || gamepad1.x) {
-            launcher.setMotorVelocity(1095); //Adjust the power as needed
+            launcher.setMotorVelocity(1110); //Adjust the power as needed
         }
         else if (gamepad2.y || gamepad1.y){
             launcher.setMotorVelocity(0);

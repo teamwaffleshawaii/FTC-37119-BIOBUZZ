@@ -15,12 +15,10 @@ public class Launcher {
     *MAXIMUM F value is from 32767/2800(max ticks/sec)
     *MAXMIMUM F VALUE IS 11.7
     **/
-    private static final double P = 30; //change this
-    private static final double I = 0.0;//Don't need to change since its smoothing error
-    private static final double D = 0.0;//dampens probably doesn't have to change
-    private static final double F = 10.3; //supplies motor with power at all times dangerous do not increase too high
-
-    // Ticks per second
+    private static final double P = 30;
+    private static final double I = 0.0;
+    private static final double D = 0.0;
+    private static final double F = 10.3;
     private static final double VELOCITY_TOLERANCE = 25.0;
 
     private double targetVelocity = 0.0;
