@@ -173,11 +173,11 @@ public class TeleOp extends LinearOpMode {
         else {
             windmill.setMotorPower(0);
         }
-        /**if (gamepad2.left_bumper || gamepad1.left_bumper) {
-            windmill.setMotorPower(-0.6);
+        if (gamepad2.left_bumper || gamepad1.left_bumper) {
+            windmill.setMotorPower(-0.3);
         }
         else {
             windmill.setMotorPower(0);
-        }*/
+        }
     }
 }

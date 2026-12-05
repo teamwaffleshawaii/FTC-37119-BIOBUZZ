@@ -38,10 +38,10 @@ public class AutoLeft extends LinearOpMode {
 
 
                 //sleep(4500);
-                drivetrain.goForward(0.5,0.25);
-                launcher.setMotorVelocity(1110);
+                //drivetrain.goForward(0.5,0.25);
+                launcher.setMotorVelocity(1130);
                 sleep(2050);
-                windmill.setMotorPower(0.37);
+                windmill.setMotorPower(0.34);
                 //intake.on();
                 sleep(1550);
                 windmill.setMotorPower(0);
@@ -68,14 +68,62 @@ public class AutoLeft extends LinearOpMode {
                 sleep(1550);
                 windmill.setMotorPower(0);
                 launcher.setMotorVelocity(0);
-                */sleep(250);
-                drivetrain.strafeLeft(3,0.6);
+                */
+                drivetrain.goForward(0.5,0.8);
+                sleep(250);
+                drivetrain.strafeLeft(4,0.8);
                 sleep(100);
-                drivetrain.goForward(5.8,0.6);
-                sleep(100);
-                drivetrain.strafeLeft(0.55,0.6);
-                //drivetrain.turnLeft(1,0.4);
+                intake.on();
+                drivetrain.goBackward(0.9,0.65);
+                sleep(500);
+                /**drivetrain.goForward(0.8,0.65);
+                sleep(450);
+                drivetrain.goBackward(0.8,0.65);
+                **/
+                sleep(450);
+                intake.off();
+                drivetrain.goForward(0.5,0.8);
+                sleep(250);
+                drivetrain.strafeRight(2,0.8);
+                drivetrain.goForward(8,0.8);
+                sleep(250);
+                drivetrain.turnRight(3.4,0.7);
+                drivetrain.strafeLeft(2,0.8);
+                launcher.setMotorVelocity(1110);
+                sleep(2050);
+                windmill.setMotorPower(0.37);
+                //intake.on();
+                sleep(1550);
+                windmill.setMotorPower(0);
+                sleep(250);
+                windmill.setMotorPower(0.37);
+                sleep(750);
+                windmill.setMotorPower(0);
+                launcher.setMotorVelocity(0);
+                sleep(250);
+                drivetrain.goForward(0.5,0.7);
+                sleep(250);
+                drivetrain.turnRight(0.85,0.7);
+                sleep(250);
+                drivetrain.goForward(2,0.7);
+                sleep(250);
+                drivetrain.turnLeft(2,0.67);
+                sleep(250);
+                drivetrain.goBackward(1.5,0.8);
+                sleep(250);
+                drivetrain.goForward(0.5,0.5);
+                sleep(150);
+                drivetrain.turnLeft(0.4,0.5);
+                sleep(250);
+                drivetrain.goBackward(0.8,0.5);
+                sleep(150);
 
+                /**drivetrain.turnRight(1.7,0.5);
+                sleep(200);
+
+                drivetrain.goBackward(0.25,0.6);
+                //drivetrain.turnLeft(1,0.4);
+**/
                 break;  //Break out of loop to stop the code
             }
         }

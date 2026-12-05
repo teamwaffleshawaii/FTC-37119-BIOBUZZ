@@ -18,7 +18,7 @@ public class Launcher {
     private static final double P = 30;
     private static final double I = 0.0;
     private static final double D = 0.0;
-    private static final double F = 10.3;
+    private static final double F = 11.0;
     private static final double VELOCITY_TOLERANCE = 25.0;
 
     private double targetVelocity = 0.0;
