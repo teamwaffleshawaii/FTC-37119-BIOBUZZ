@@ -12,8 +12,8 @@ import org.firstinspires.ftc.teamcode.subsystems.Windmill;
  * Drivetrain handles encoder moves; Launcher and Windmill handle shooting.
  * Controls and action order remain those of FTC 37119.
  */
-@Autonomous (name = "AutoLeftPark")
-public class AutoLeftPark extends LinearOpMode {
+@Autonomous (name = "AutoPark")
+public class AutoPark extends LinearOpMode {
     // Each subsystem owns one mechanism; this OpMode decides when it acts.
     private final Drivetrain drivetrain = new Drivetrain();
     private final Intake intake = new Intake();
