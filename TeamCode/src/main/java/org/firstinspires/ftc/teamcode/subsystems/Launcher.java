@@ -15,7 +15,7 @@ public class Launcher {
     *MAXIMUM F value is from 32767/2800(max ticks/sec)
     *MAXMIMUM F VALUE IS 11.7
     **/
-    private static final double P = 30;
+    private static final double P = 34;
     private static final double I = 0.0;
     private static final double D = 0.0;
     private static final double F = 11.0;

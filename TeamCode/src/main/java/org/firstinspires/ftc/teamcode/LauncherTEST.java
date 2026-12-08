@@ -27,20 +27,22 @@ public class LauncherTEST extends LinearOpMode {
         waitForStart();
 
         if (opModeIsActive() && !isStopRequested()) {
-            setLauncher(1121);
+            setLauncher(1108);
             waitAndLog("Spin up", 2250);
 
-            windmill.setMotorPower(0.45);
+            windmill.setMotorPower(0.5);
             waitAndLog("Shot 1", 1550);
 
             windmill.setMotorPower(0);
             waitAndLog("Recover", 750);
+            intake.on();
 
-            windmill.setMotorPower(0.45);
+            windmill.setMotorPower(0.5);
             waitAndLog("Shot 2", 750);
 
             setLauncher(0);
             waitAndLog("Spin down", 500);
+            intake.off();
         }
     }
 
