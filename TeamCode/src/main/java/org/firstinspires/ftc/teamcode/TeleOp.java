@@ -145,11 +145,13 @@ public class TeleOp extends LinearOpMode {
         // Either gamepad can control intake. A wins if A and B are held together.
         if (gamepad1.a || gamepad2.a) {
             intake.on();
+            windmill.setMotorPower(-0.10);
 
         }
 
         else if (gamepad1.b || gamepad2.b){
             intake.reverse();
+            windmill.setMotorPower(-0.10);
         }
 
         else {

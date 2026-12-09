@@ -39,58 +39,39 @@ public class AutoRight extends LinearOpMode {
 
                 //sleep(4500);
                 //drivetrain.goForward(0.5,0.25);
-                launcher.setMotorVelocity(1120);
-                sleep(2050);
-                windmill.setMotorPower(0.34);
+                launcher.setMotorVelocity(1108);
+                sleep(1850);
+                windmill.setMotorPower(0.37);
                 //intake.on();
                 sleep(1550);
                 windmill.setMotorPower(0);
                 sleep(250);
                 intake.on();
-                windmill.setMotorPower(0.37);
-                sleep(750);
+                windmill.setMotorPower(0.5);
+                sleep(950);
                 windmill.setMotorPower(0);
                 launcher.setMotorVelocity(0);
                 intake.off();
-                sleep(10500);
-               /** sleep(200);
-                drivetrain.strafeLeft(3.8,0.6);
-                sleep(100);
-                drivetrain.goBackward(0.65,0.6);
-                intake.on();
-                sleep(750);
-                intake.off();
-                sleep(100);
-                drivetrain.strafeRight(3.8,0.4);
                 sleep(250);
-                launcher.setMotorVelocity(1095);
-                sleep(1750);
-                windmill.setMotorPower(0.6);
-                sleep(1550);
-                windmill.setMotorPower(0);
-                launcher.setMotorVelocity(0);
-                */
                 drivetrain.goForward(0.5,0.8);
                 sleep(250);
                 drivetrain.strafeLeft(4,0.8);
                 sleep(100);
                 intake.on();
                 drivetrain.goBackward(0.9,0.65);
-                sleep(500);
-                /**drivetrain.goForward(0.8,0.65);
-                sleep(450);
-                drivetrain.goBackward(0.8,0.65);
-                **/
-                sleep(450);
+                sleep(250);
+                drivetrain.strafeRight(1.5,0.65);
+                sleep(250);
                 intake.off();
                 drivetrain.goForward(0.5,0.8);
                 sleep(250);
-                drivetrain.strafeRight(2,0.8);
                 drivetrain.goForward(8,0.8);
                 sleep(250);
                 drivetrain.turnRight(3.4,0.8);
-                drivetrain.strafeLeft(2,0.8);
-                launcher.setMotorVelocity(1105);
+                drivetrain.strafeLeft(1.65,0.8);
+                sleep(250);
+                drivetrain.goBackward(0.8,0.6);
+                launcher.setMotorVelocity(1100);
                 sleep(2050);
                 windmill.setMotorPower(0.37);
                 //intake.on();
@@ -102,31 +83,10 @@ public class AutoRight extends LinearOpMode {
                 windmill.setMotorPower(0);
                 launcher.setMotorVelocity(0);
                 sleep(250);
-                drivetrain.goForward(0.5,0.8);
-                sleep(250);
-                drivetrain.turnRight(0.85,0.8);
-                sleep(250);
-                drivetrain.goForward(2,0.8);
-                sleep(250);
-                drivetrain.turnLeft(2,0.8);
-                sleep(250);
-                drivetrain.goBackward(1.5,0.8);
-                sleep(250);
-                drivetrain.goForward(0.5,0.8);
-                sleep(150);
-                drivetrain.turnLeft(0.4,0.8);
-                sleep(250);
-                drivetrain.strafeLeft(0.8,0.8);
-                sleep(150);
-                drivetrain.goBackward(1,0.8);
-                sleep(150);
-
-                /**drivetrain.turnRight(1.7,0.5);
-                sleep(200);
-
-                drivetrain.goBackward(0.25,0.6);
-                //drivetrain.turnLeft(1,0.4);
-**/
+                drivetrain.goForward(0.8,0.65);
+                drivetrain.strafeRight(3.6,0.65);
+                sleep(450);
+                drivetrain.turnLeft(1.5,0.65);
                 break;  //Break out of loop to stop the code
             }
         }
