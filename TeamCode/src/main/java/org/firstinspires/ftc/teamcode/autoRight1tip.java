@@ -39,7 +39,7 @@ public class autoRight1tip extends LinearOpMode {
 
                 //sleep(4500);
                 //drivetrain.goForward(0.5,0.25);
-                launcher.setMotorVelocity(1120);
+                launcher.setMotorVelocity(1115);
                 sleep(2050);
                 windmill.setMotorPower(0.34);
                 //intake.on();
@@ -48,10 +48,11 @@ public class autoRight1tip extends LinearOpMode {
                 sleep(250);
                 intake.on();
                 windmill.setMotorPower(0.37);
-                sleep(750);
+                sleep(950);
                 windmill.setMotorPower(0);
                 launcher.setMotorVelocity(0);
                 intake.off();
+                sleep(500);
 
                 drivetrain.goForward(0.5,0.8);
                 sleep(250);
@@ -59,17 +60,17 @@ public class autoRight1tip extends LinearOpMode {
                 sleep(100);
                 intake.on();
                 drivetrain.goBackward(0.9,0.65);
-                sleep(500);
+                sleep(250);
                 /**drivetrain.goForward(0.8,0.65);
                  sleep(450);
                  drivetrain.goBackward(0.8,0.65);
                  **/
-                sleep(450);
-                intake.off();
-                drivetrain.goForward(6,0.65);
                 sleep(250);
-                drivetrain.strafeLeft(1.5,0.65);
-                drivetrain.turnRight(1.7,0.5);
+                intake.off();
+                drivetrain.goForward(6.5,0.65);
+                sleep(250);
+                drivetrain.strafeLeft(1.9,0.65);
+                drivetrain.turnRight(1.5,0.5);
                  sleep(200);
                 break;  //Break out of loop to stop the code
             }

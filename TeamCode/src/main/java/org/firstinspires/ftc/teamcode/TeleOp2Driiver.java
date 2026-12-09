@@ -158,7 +158,7 @@ public class TeleOp2Driiver extends LinearOpMode {
     /** Launcher is latched: releasing X does not turn it off; Y does. */
     public void launch() {
         if (gamepad2.x  ) {
-            launcher.setMotorVelocity(1115); //Adjust the power as needed
+            launcher.setMotorVelocity(1108); //Adjust the power as needed
         }
         else if (gamepad2.y ){
             launcher.setMotorVelocity(0);

@@ -12,7 +12,7 @@ import org.firstinspires.ftc.teamcode.subsystems.Windmill;
  * Drivetrain handles encoder moves; Launcher and Windmill handle shooting.
  * Controls and action order remain those of FTC 37119.
  */
-@Autonomous (name = "AutoRight")
+@Autonomous (name = "AutoRight-1.5 tip")
 public class AutoRight extends LinearOpMode {
     // Each subsystem owns one mechanism; this OpMode decides when it acts.
     private final Drivetrain drivetrain = new Drivetrain();
@@ -52,7 +52,7 @@ public class AutoRight extends LinearOpMode {
                 windmill.setMotorPower(0);
                 launcher.setMotorVelocity(0);
                 intake.off();
-                //sleep(2500);
+                sleep(10500);
                /** sleep(200);
                 drivetrain.strafeLeft(3.8,0.6);
                 sleep(100);
