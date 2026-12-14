@@ -63,6 +63,7 @@ public class AutoRight extends LinearOpMode {
                 drivetrain.strafeRight(1.5,0.65);
                 sleep(250);
                 intake.off();
+                windmill.setMotorPower(-0.04);
                 drivetrain.goForward(0.5,0.8);
                 sleep(250);
                 drivetrain.goForward(8,0.8);
@@ -70,6 +71,7 @@ public class AutoRight extends LinearOpMode {
                 drivetrain.turnRight(3.4,0.8);
                 drivetrain.strafeLeft(1.65,0.8);
                 sleep(250);
+                windmill.setMotorPower(0);
                 drivetrain.goBackward(0.8,0.6);
                 launcher.setMotorVelocity(1100);
                 sleep(2050);

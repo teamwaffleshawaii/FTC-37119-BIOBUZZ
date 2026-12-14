@@ -145,36 +145,34 @@ public class TeleOp extends LinearOpMode {
         // Either gamepad can control intake. A wins if A and B are held together.
         if (gamepad1.a || gamepad2.a) {
             intake.on();
-            windmill.setMotorPower(-0.10);
-
+            windmill.setMotorPower(-0.08);
         }
 
         else if (gamepad1.b || gamepad2.b){
             intake.reverse();
-            windmill.setMotorPower(-0.10);
+            //windmill.setMotorPower(-0.10);
         }
 
-        else {
-            intake.off();
-        }
-    }
-
-    /** Launcher is latched: releasing X does not turn it off; Y does. */
-    public void launch() {
-        if (gamepad2.x || gamepad1.x) {
+        else if (gamepad2.x ||gamepad1.x) {
             launcher.setMotorVelocity(1108); //Adjust the power as needed
         }
-        else if (gamepad2.y || gamepad1.y){
+        else if (gamepad2.y||gamepad1.y) {
             launcher.setMotorVelocity(0);
         }
 
         // Windmill runs only while gamepad 2 right bumper is held.
-        if (gamepad2.right_bumper || gamepad1.right_bumper) {
-            windmill.setMotorPower(0.45);
+        else if (gamepad2.right_bumper || gamepad1.right_bumper) {
+            windmill.setMotorPower(0.5);
         }
         else {
             windmill.setMotorPower(0);
+            intake.off();
         }
+
+    }
+
+    /** Launcher is latched: releasing X does not turn it off; Y does. */
+    public void launch() {
 
     }
 }
